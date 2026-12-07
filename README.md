@@ -36,7 +36,7 @@ Click into any folder to view the source code and specific learning notes:
 
 8.  **Inheritance and Access Controls:**
     Method overriding, extends & super keyword and access modifiers (`public, private, protected`).
-    **Folder Name: [Coming Soon]**
+    Folder Name: [./Day8/08_Inheritance.ts]
 
 9.  **Interfaces and Modules:**
     Defining & implementing interfaces and Importing & Exporting Modules.
